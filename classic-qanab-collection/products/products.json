@@ -228,5 +228,28 @@
       "detail_en": "images/10-lacquer-curve-set-detail-en.jpg",
       "detail_ar": "images/10-lacquer-curve-set-detail-ar.jpg"
     }
+  },
+  {
+    "id": "11",
+    "slug": "carlo-channel-set",
+    "name": "Carlo Channel Set",
+    "name_ar": "طقم كارلو بقنوات ظهر",
+    "tagline": "Cream channel-tufted sofa set with dark walnut frame",
+    "color": "Cream ivory",
+    "fabric": "Cream performance weave with vertical channel-tufted back",
+    "shape": "Three-seater sofa plus matching armchairs with dark polished walnut frames outlining the curved back and arms, vertical channel tufting on the interior backrest, and elegant curved wood legs; includes glossy dark wood coffee table with turned legs",
+    "accents": "Champagne diamond-texture and cream throw pillows; white floral centerpiece",
+    "dims": "Sofa W 220 × D 90 × H 95 cm; Chair W 75 × D 80 × H 95 cm",
+    "seat_h": "45 cm",
+    "price": "SAR 7,400",
+    "compare_at": "SAR 8,600",
+    "source": "references/12-carlo-ref-a.jpg",
+    "images": {
+      "front": "images/11-carlo-channel-set-front.jpg",
+      "angle": "images/11-carlo-channel-set-angle.jpg",
+      "side": "images/11-carlo-channel-set-side.jpg",
+      "detail_en": "images/11-carlo-channel-set-detail-en.jpg",
+      "detail_ar": "images/11-carlo-channel-set-detail-ar.jpg"
+    }
   }
 ]

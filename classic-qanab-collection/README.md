@@ -1,6 +1,6 @@
 # Classic Qanab — قنب كلاسيك
 
-Modern-classic sofa collection for Majalis Alfarah: **10 products × 5 photos = 50 images**.
+Modern-classic sofa collection for Majalis Alfarah: **11 products × 5 photos = 55 images**.
 
 Each product includes:
 
@@ -54,4 +54,5 @@ python3 upload_to_shopify.py
 7. Cane Panel Classic  
 8. Sage Frame Ensemble  
 9. Cane Living Suite  
-10. Lacquer Curve Set  
+10. Lacquer Curve Set
+11. Carlo Channel Set

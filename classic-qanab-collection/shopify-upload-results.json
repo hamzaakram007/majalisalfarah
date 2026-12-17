@@ -88,5 +88,14 @@
     "admin_url": "https://admin.shopify.com/store/0uekra-zs/products/15655206584619",
     "store_url": "https://majalisalfarah.shop/products/lacquer-curve-set-classic-qanab",
     "status": "created"
+  },
+  {
+    "id": "11",
+    "slug": "carlo-channel-set",
+    "product_id": 15655268614443,
+    "handle": "carlo-channel-set-classic-qanab",
+    "admin_url": "https://admin.shopify.com/store/0uekra-zs/products/15655268614443",
+    "store_url": "https://majalisalfarah.shop/products/carlo-channel-set-classic-qanab",
+    "status": "created"
   }
 ]
