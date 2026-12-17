@@ -41,3 +41,10 @@ Product detail infographic card matching sample-detail-en style: lifestyle photo
 Same layout as detail-en but ARABIC ONLY callouts (RTL). Labels: اسم المنتج, القماش, الأبعاد, ارتفاع المقعد, ملاحظة التصميم. Use Eastern Arabic digits for numbers where appropriate. Mention ٦ أمتار for size. No English text on the image.
 
 Use product fields from products.json for accurate materials/colors/dims in prompts.
+
+## Uniqueness rule (critical)
+
+Each product must look like a **different sofa**, not a renamed twin.
+- Do NOT reuse the cream bouclé + sage pillows + fluted nesting tables + wavy mirror scene.
+- Match the assigned product's colour, fabric, and form exactly.
+- Change room setting, coffee table style, and accent palette so products are visually distinct at thumbnail size.

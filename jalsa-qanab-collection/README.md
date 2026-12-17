@@ -44,19 +44,18 @@ python3 upload_to_shopify.py
 ```
 
 ## Products
-
 1. Cream Bouclé Cloud U  
 2. Oak Tray Living L  
 3. Oatmeal Chocolate L  
-4. Sage Bridge Ottoman  
+4. Emerald Velvet Pit  
 5. Greige Blue Accent  
 6. Dark Wood Tray L  
-7. Bouclé Palette Suite  
-8. Sultan Cream Luxe  
-9. Dual Bridge Stool Set  
+7. Camel Suede Straight  
+8. Ink Blue Channel U  
+9. White Stone Platform  
 10. Navy Deep Block  
 11. Heather Walnut Modular  
-12. Taupe Channel Majlis  
-13. Ivory Fluted Nest  
-14. Charcoal Cloud Chaise  
-15. Sandstone Wood Inset  
+12. Rose Quartz Cloud  
+13. Olive Wrap Banquette  
+14. Cognac Block Modular  
+15. Graphite Marble Shelf
