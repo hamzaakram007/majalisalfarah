@@ -33,3 +33,17 @@ python3 scripts/deploy_to_shopify.py
 ```
 
 Menu item is placed directly under **Jalsa Qanab – جلسة قناب**.
+
+## Collection title (live theme)
+
+Storefront collection H1 uses bilingual split lines so English and Arabic never overlap:
+
+- English: **Tagam Qanab**
+- Arabic: **أطقم القناب** (clearer than طقم قناب)
+
+Theme changes (Shopify Admin theme `majalisalfarah`):
+
+- `blocks/collection-title.liquid` — splits `EN – AR` titles onto two isolated lines
+- `templates/collection.json` — collection heading uses the `collection-title` block
+
+Reference copy of the liquid fix: `theme/collection-title.liquid`.
