@@ -6,6 +6,8 @@ The older static HTML site is preserved in [`majalisalfarah/`](majalisalfarah/) 
 
 **The Wood Chapter — Comfort Forward 2026** sculptural seating product shots (20 pieces × 3 angles) live in [`the-wood-chapter/`](the-wood-chapter/).
 
+**Jalsa Qanab — جلسة قناب** modern low-profile 6-meter sofas (15 products × 5 photos) live in [`jalsa-qanab-collection/`](jalsa-qanab-collection/) and on the store at [majalisalfarah.shop/collections/jalsa-qanab](https://majalisalfarah.shop/collections/jalsa-qanab).
+
 ## Quick start
 
 ```bash

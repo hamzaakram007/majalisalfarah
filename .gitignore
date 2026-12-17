@@ -1,37 +1,33 @@
-# Dependencies
-node_modules/
-.pnp
-.pnp.*
 
-# Next.js / build
-.next/
-out/
+# Archives & local clutter
 build/
+coverage/
+# Dependencies
 dist/
-*.tsbuildinfo
-
-# Env & secrets
+.DS_Store
 .env
 .env.*
 !.env.example
-*.pem
-
-# Vercel
-.vercel
-
-# OS / editor
-.DS_Store
-Thumbs.db
+# Env & secrets
 .idea/
-.vscode/
-
 # Logs / debug
+.next/
+# Next.js / build
+node_modules/
 npm-debug.log*
+# OS / editor
+out/
+*.pem
+.pnp
+.pnp.*
+.pnpm-debug.log*
+__pycache__/
+Thumbs.db
+tmp-*.json
+*.tsbuildinfo
+.vercel
+# Vercel
+.vscode/
 yarn-debug.log*
 yarn-error.log*
-.pnpm-debug.log*
-coverage/
-
-# Archives & local clutter
 *.zip
-tmp-*.json
