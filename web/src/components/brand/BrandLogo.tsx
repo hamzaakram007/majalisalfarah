@@ -2,6 +2,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 
+function hasArabic(text: string) {
+  return /[\u0600-\u06FF]/.test(text);
+}
+
 export function BrandLogo({
   href,
   name,
@@ -15,6 +19,8 @@ export function BrandLogo({
   className?: string;
   showWordmark?: boolean;
 }) {
+  const arabicSubtitle = subtitle ? hasArabic(subtitle) : false;
+
   const inner = (
     <span
       className={cn(
@@ -33,12 +39,24 @@ export function BrandLogo({
         />
       </span>
       {showWordmark && (
-        <span className="flex flex-col leading-tight">
-          <span className="text-base font-black tracking-tight text-stone-950 md:text-lg">
+        <span className="flex min-w-0 flex-col leading-tight">
+          <span
+            className={cn(
+              "truncate text-base font-black text-stone-950 md:text-lg",
+              !hasArabic(name) && "tracking-tight",
+            )}
+          >
             {name}
           </span>
           {subtitle && (
-            <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-stone-500">
+            <span
+              className={cn(
+                "text-[10px] font-semibold text-stone-500",
+                arabicSubtitle
+                  ? "tracking-normal"
+                  : "uppercase tracking-[0.2em]",
+              )}
+            >
               {subtitle}
             </span>
           )}

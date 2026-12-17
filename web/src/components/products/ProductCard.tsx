@@ -4,9 +4,9 @@ import Image from "next/image";
 import Link from "next/link";
 import { AddToCartButton } from "@/components/products/AddToCartButton";
 import type { Locale } from "@/lib/i18n/config";
-import type { Dictionary } from "@/lib/i18n/dictionaries";
+import { categoryLabel, type Dictionary } from "@/lib/i18n/dictionaries";
 import type { ProductWithTranslation } from "@/lib/data/mock";
-import { formatSar } from "@/lib/utils";
+import { cn, formatSar } from "@/lib/utils";
 
 export function ProductCard({
   product,
@@ -18,6 +18,7 @@ export function ProductCard({
   dict: Dictionary;
 }) {
   const inStock = product.stock > 0;
+  const category = categoryLabel(dict, product.category_slug);
 
   return (
     <article className="flex flex-col overflow-hidden rounded-2xl border border-stone-200 bg-[#fffaf1] shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
@@ -31,9 +32,14 @@ export function ProductCard({
         />
       </div>
       <div className="flex flex-1 flex-col gap-2 p-4">
-        {product.category_slug && (
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-stone-500">
-            {product.category_slug}
+        {category && (
+          <p
+            className={cn(
+              "text-xs font-semibold text-stone-500",
+              locale === "en" && "uppercase tracking-[0.18em]",
+            )}
+          >
+            {category}
           </p>
         )}
         <h3 className="font-black text-stone-950">{product.name}</h3>

@@ -81,7 +81,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1493663284031-b7e3aefcae8e"),
     category_slug: "sofas",
     en: { name: "Modern Three-Seat Sofa", description: "Clean-lined three-seat sofa for living rooms and majlis lounges." },
-    ar: { name: "كنب مودرن ثلاثي", description: "كنب بثلاثة مقاعد بخطوط عصرية للمجالس وغرف المعيشة." },
+    ar: { name: "كنب مودرن بثلاثة مقاعد", description: "كنب بثلاثة مقاعد بخطوط عصرية للمجالس وغرف المعيشة." },
   },
   {
     index: 3,
@@ -103,7 +103,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1586023492125-27b2c045efd7"),
     category_slug: "sofas",
     en: { name: "Boucle Lounge Sofa", description: "Soft boucle sofa with a sculptural silhouette and premium foam." },
-    ar: { name: "كنب بوكليه لاونج", description: "كنب بوكليه ناعم بتصميم منحني وفوم فاخر." },
+    ar: { name: "كنب بوكليه للاسترخاء", description: "كنب بوكليه ناعم بتصميم منحني وفوم فاخر." },
   },
   {
     index: 5,
@@ -114,7 +114,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1540574163026-643ea20ade25"),
     category_slug: "sofas",
     en: { name: "Compact Apartment Sofa", description: "Space-saving two-seat sofa for apartments, offices, and guest rooms." },
-    ar: { name: "كنب شقق صغير", description: "كنب مقعدين موفر للمساحة للشقق والمكاتب وغرف الضيوف." },
+    ar: { name: "كنب صغير للشقق", description: "كنب بمقعدين موفر للمساحة للشقق والمكاتب وغرف الضيوف." },
   },
   {
     index: 6,
@@ -169,7 +169,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1618221195710-dd6b41faaea6"),
     category_slug: "sofas",
     en: { name: "Custom Modular Sofa", description: "Build-your-own modular sofa with configurable corners, lengths, and fabrics." },
-    ar: { name: "كنب مودولار حسب الطلب", description: "كنب وحدات قابل للتخصيص بالزوايا والأطوال والأقمشة." },
+    ar: { name: "كنب وحدات حسب الطلب", description: "كنب وحدات قابل للتخصيص بالزوايا والأطوال والأقمشة." },
   },
   {
     index: 11,
@@ -389,7 +389,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1618221195710-dd6b41faaea6"),
     category_slug: "majlis",
     en: { name: "VIP Majlis Design Service", description: "Consultation and layout plan for premium majlis rooms." },
-    ar: { name: "خدمة تصميم مجلس VIP", description: "استشارة ومخطط توزيع للمجالس الفاخرة." },
+    ar: { name: "خدمة تصميم مجلس فاخر", description: "استشارة ومخطط توزيع للمجالس الفاخرة." },
   },
   {
     index: 31,
@@ -819,9 +819,9 @@ function mockOptionGroupsForSlug(
         is_quote_only: false,
         sort_order: 0,
         values: [
-          { id: "ov-15", group_id: `og-thickness-${slug}`, value_key: "15", price_adjustment_sar: -40, label: "15 cm", sort_order: 0 },
-          { id: "ov-20", group_id: `og-thickness-${slug}`, value_key: "20", price_adjustment_sar: 0, label: "20 cm", sort_order: 1 },
-          { id: "ov-25", group_id: `og-thickness-${slug}`, value_key: "25", price_adjustment_sar: 60, label: "25 cm", sort_order: 2 },
+          { id: "ov-15", group_id: `og-thickness-${slug}`, value_key: "15", price_adjustment_sar: -40, label: t("15 cm", "١٥ سم"), sort_order: 0 },
+          { id: "ov-20", group_id: `og-thickness-${slug}`, value_key: "20", price_adjustment_sar: 0, label: t("20 cm", "٢٠ سم"), sort_order: 1 },
+          { id: "ov-25", group_id: `og-thickness-${slug}`, value_key: "25", price_adjustment_sar: 60, label: t("25 cm", "٢٥ سم"), sort_order: 2 },
         ],
       },
     ];

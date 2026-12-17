@@ -7,7 +7,8 @@ import { TrackedWhatsAppLink } from "@/components/analytics/TrackedWhatsAppLink"
 import { ProductCard } from "@/components/products/ProductCard";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { isLocale, type Locale } from "@/lib/i18n/config";
-import { getDictionary } from "@/lib/i18n/dictionaries";
+import { categoryLabel, getDictionary } from "@/lib/i18n/dictionaries";
+import { cn } from "@/lib/utils";
 import { getProduct, getRelatedProducts } from "@/lib/data/products";
 import { buildPageMetadata } from "@/lib/seo/metadata";
 import {
@@ -89,11 +90,24 @@ export default async function ProductDetailPage({
         </div>
         <div className="rounded-[2rem] bg-[#fffaf1] p-8 shadow-sm ring-1 ring-stone-200">
           {product.category_slug && (
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-stone-500">
-              {product.category_slug}
+            <p
+              className={cn(
+                "text-sm font-semibold text-stone-500",
+                locale === "en" && "uppercase tracking-[0.2em]",
+              )}
+            >
+              {categoryLabel(dict, product.category_slug)}
             </p>
           )}
-          <h1 className="mt-3 text-4xl font-black tracking-tight">{product.name}</h1>
+          <h1
+            className={
+              locale === "ar"
+                ? "mt-3 text-4xl font-black"
+                : "mt-3 text-4xl font-black tracking-tight"
+            }
+          >
+            {product.name}
+          </h1>
           <p className="mt-4 leading-7 text-stone-700">{product.description}</p>
 
           <div className="mt-5 rounded-2xl bg-[#f4eee4] p-4 text-sm leading-6 text-stone-700">
