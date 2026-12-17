@@ -47,7 +47,13 @@ export default async function PolicyPage({
     <div className="bg-[#f4eee4]">
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 lg:grid-cols-[0.7fr_1.3fr]">
         <aside className="rounded-[2rem] bg-stone-950 p-6 text-white lg:sticky lg:top-6 lg:h-fit">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-stone-300">
+          <p
+            className={
+              locale === "ar"
+                ? "text-sm font-semibold text-stone-300"
+                : "text-sm font-semibold uppercase tracking-[0.2em] text-stone-300"
+            }
+          >
             {locale === "ar" ? "معلومات مهمة" : "Important Information"}
           </p>
           <h1 className="mt-4 text-3xl font-black">{policy.title}</h1>

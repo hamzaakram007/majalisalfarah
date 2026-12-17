@@ -83,11 +83,11 @@ export default async function HomePage({
   const wa = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "966570169672";
 
   const categoryTiles = [
-    { key: "sofas", label: dict.categories.sofas, sub: locale === "ar" ? "كنب" : "Sofas", href: `${base}/products#sofas`, image: brandImages.hero },
-    { key: "foam", label: dict.categories.foam, sub: locale === "ar" ? "فوم" : "Foam", href: `${base}/products#foam`, image: brandImages.foam },
-    { key: "majlis", label: dict.categories.decor, sub: locale === "ar" ? "مجالس" : "Majlis", href: `${base}/products#majlis`, image: brandImages.majlis },
-    { key: "curtains", label: dict.categories.curtains, sub: locale === "ar" ? "ستائر" : "Curtains", href: `${base}/products#curtains`, image: brandImages.curtains },
-    { key: "custom", label: dict.categories.custom, sub: locale === "ar" ? "مخصص" : "Custom", href: `${base}/customizer`, image: brandImages.customSofa },
+    { key: "sofas", label: dict.categories.sofas, sub: dict.categories.sofaSub, href: `${base}/products#sofas`, image: brandImages.hero },
+    { key: "foam", label: dict.categories.foam, sub: dict.categories.foamSub, href: `${base}/products#foam`, image: brandImages.foam },
+    { key: "majlis", label: dict.categories.majlis, sub: dict.categories.majlisSub, href: `${base}/products#majlis`, image: brandImages.majlis },
+    { key: "curtains", label: dict.categories.curtains, sub: dict.categories.curtainsSub, href: `${base}/products#curtains`, image: brandImages.curtains },
+    { key: "custom", label: dict.categories.custom, sub: dict.categories.customSub, href: `${base}/customizer`, image: brandImages.customSofa },
   ];
 
   const trustItems = [
@@ -130,15 +130,27 @@ export default async function HomePage({
       <section className="relative overflow-hidden border-b border-stone-200 bg-[#f4eee4]">
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-12 md:grid-cols-[1fr_1.05fr] md:py-20">
           <div className="relative z-10">
-            <p className="text-xs font-semibold uppercase tracking-[0.28em] text-stone-600">
+            <p
+              className={
+                locale === "ar"
+                  ? "text-xs font-semibold text-stone-600"
+                  : "text-xs font-semibold uppercase tracking-[0.28em] text-stone-600"
+              }
+            >
               {dict.hero.eyebrow}
             </p>
-            <h1 className="mt-5 text-4xl font-black leading-[0.95] tracking-tight text-stone-950 md:text-6xl lg:text-7xl">
+            <h1
+              className={
+                locale === "ar"
+                  ? "mt-5 text-4xl font-black leading-[1.05] text-stone-950 md:text-6xl lg:text-7xl"
+                  : "mt-5 text-4xl font-black leading-[0.95] tracking-tight text-stone-950 md:text-6xl lg:text-7xl"
+              }
+            >
               {dict.hero.title}
-              <span className="mt-2 block text-3xl md:text-5xl" dir="rtl">
-                {dict.hero.arabicTitle}
-              </span>
             </h1>
+            <p className="mt-3 text-lg font-semibold text-stone-600 md:text-xl">
+              {dict.hero.tagline}
+            </p>
             <p className="mt-6 max-w-xl text-lg leading-8 text-stone-700">
               {dict.hero.subtitle}
             </p>
@@ -229,7 +241,7 @@ export default async function HomePage({
                 <div className="flex flex-col items-center p-4 text-center">
                   <CategoryIcon type={tile.key === "majlis" ? "decor" : tile.key} />
                   <h3 className="mt-3 font-black">{tile.label}</h3>
-                  <p className="text-xs font-semibold text-stone-500" dir="rtl">
+                  <p className="mt-1 text-xs font-semibold leading-5 text-stone-500">
                     {tile.sub}
                   </p>
                 </div>
@@ -246,7 +258,7 @@ export default async function HomePage({
               {locale === "ar" ? "أكثر من 30 عاماً من الجودة" : "Over 30 Years of Quality"}
             </h2>
             <p className="mt-6 leading-7 text-stone-700">
-              {dict.home.whyUs}. {dict.home.seoBlockBody.slice(0, 180)}…
+              {dict.home.whyUs}. {dict.footerBlurb}
             </p>
             <Link
               href={`${base}/location`}
@@ -289,7 +301,7 @@ export default async function HomePage({
               href={`${base}/customizer`}
               className="mt-7 inline-block rounded-full bg-stone-950 px-6 py-3 text-sm font-semibold text-white"
             >
-              {dict.categories.customOrder}
+              {dict.nav.customizer}
             </Link>
           </div>
         </div>
@@ -396,7 +408,7 @@ export default async function HomePage({
               rel="noopener noreferrer"
               className="rounded-full bg-emerald-600 px-6 py-3 text-sm font-semibold hover:bg-emerald-500"
             >
-              WhatsApp
+              {locale === "ar" ? "واتساب" : "WhatsApp"}
             </a>
             <Link
               href={`${base}/callback`}

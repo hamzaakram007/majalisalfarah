@@ -31,10 +31,11 @@ export function buildPageMetadata({
   const ogImage =
     image ??
     "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1200&q=80";
+  const brandName = locale === "ar" ? siteConfig.nameAr : siteConfig.name;
   const fullTitle =
     title === siteConfig.name || title === siteConfig.nameAr
-      ? `${siteConfig.name} | ${siteConfig.nameAr}`
-      : `${title} | ${siteConfig.name}`;
+      ? brandName
+      : `${title} | ${brandName}`;
 
   return {
     title: fullTitle,
@@ -52,7 +53,7 @@ export function buildPageMetadata({
       type: "website",
       locale: locale === "ar" ? "ar_SA" : "en_SA",
       url: canonical,
-      siteName: siteConfig.name,
+      siteName: brandName,
       title: fullTitle,
       description: desc,
       images: [{ url: ogImage, width: 1200, height: 630, alt: title }],

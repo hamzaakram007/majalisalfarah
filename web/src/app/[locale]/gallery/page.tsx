@@ -19,7 +19,8 @@ export default async function GalleryPage({
 }) {
   const { locale: localeParam } = await params;
   if (!isLocale(localeParam)) notFound();
-  const dict = getDictionary(localeParam as Locale);
+  const locale = localeParam as Locale;
+  const dict = getDictionary(locale);
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-12">
@@ -27,7 +28,16 @@ export default async function GalleryPage({
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {images.map((src, i) => (
           <div key={src} className="relative aspect-[4/3] overflow-hidden rounded-xl bg-zinc-100">
-            <Image src={src} alt={`Gallery ${i + 1}`} fill className="object-cover" />
+            <Image
+              src={src}
+              alt={
+                locale === "ar"
+                  ? `${dict.gallery.title} ${i + 1}`
+                  : `Gallery ${i + 1}`
+              }
+              fill
+              className="object-cover"
+            />
           </div>
         ))}
       </div>

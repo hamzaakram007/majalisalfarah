@@ -28,14 +28,23 @@ export function SiteHeader({
 
   return (
     <header className="sticky top-0 z-40 border-b border-stone-200/80 bg-[#f4eee4]/95 text-stone-950 backdrop-blur-md">
-      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-4">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-4 gap-y-3 px-4 py-4">
         <BrandLogo
           href={base}
           name={dict.brand}
           subtitle={dict.hero.eyebrow}
         />
-        <nav aria-label={locale === "ar" ? "القائمة الرئيسية" : "Main navigation"}>
-          <ul className="flex flex-wrap items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.1em] md:gap-3 md:text-xs md:tracking-[0.12em]">
+        <nav
+          aria-label={locale === "ar" ? "القائمة الرئيسية" : "Main navigation"}
+          className="min-w-0 flex-1 basis-full md:basis-auto md:flex-none"
+        >
+          <ul
+            className={cn(
+              "flex flex-wrap items-center gap-x-2 gap-y-2 text-xs font-semibold md:justify-end md:gap-x-3",
+              locale === "en" &&
+                "text-[11px] uppercase tracking-[0.1em] md:text-xs md:tracking-[0.12em]",
+            )}
+          >
             {links.map((l) => (
               <li key={l.href}>
                 <Link

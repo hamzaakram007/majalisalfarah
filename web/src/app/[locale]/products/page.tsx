@@ -52,15 +52,27 @@ export default async function ProductsPage({
         )}
       />
       <section className="mx-auto max-w-6xl px-4 py-12">
-        <p className="text-sm font-semibold uppercase tracking-[0.22em] text-stone-600">
+        <p
+          className={
+            locale === "ar"
+              ? "text-sm font-semibold text-stone-600"
+              : "text-sm font-semibold uppercase tracking-[0.22em] text-stone-600"
+          }
+        >
           {dict.categories.title}
         </p>
-        <h1 className="mt-3 text-4xl font-black tracking-tight md:text-5xl">
+        <h1
+          className={
+            locale === "ar"
+              ? "mt-3 text-4xl font-black md:text-5xl"
+              : "mt-3 text-4xl font-black tracking-tight md:text-5xl"
+          }
+        >
           {dict.products.title}
         </h1>
         <p className="mt-3 max-w-2xl text-stone-600">
           {locale === "ar"
-            ? `${products.length} منتجاً في ${categories.length} فئات`
+            ? `${products.length} منتجًا في ${categories.length} فئات`
             : `${products.length} products across ${categories.length} categories`}
         </p>
 
@@ -91,8 +103,16 @@ export default async function ProductsPage({
                 {category.description}
               </p>
               <p className="mt-3 text-xs font-semibold text-stone-500">
-                {products.filter((p) => p.category_slug === category.slug).length}{" "}
-                {locale === "ar" ? "منتج" : "items"}
+                {(() => {
+                  const count = products.filter(
+                    (p) => p.category_slug === category.slug,
+                  ).length;
+                  if (locale !== "ar") return `${count} items`;
+                  if (count === 1) return "منتج واحد";
+                  if (count === 2) return "منتجان";
+                  if (count >= 3 && count <= 10) return `${count} منتجات`;
+                  return `${count} منتجًا`;
+                })()}
               </p>
               {category.slug === "curtains" && (
                 <p className="mt-4 inline-block rounded-full bg-stone-950 px-3 py-1 text-xs font-semibold text-white">
@@ -131,7 +151,7 @@ export default async function ProductsPage({
                 </div>
                 {category.slug === "curtains" && (
                   <span className="rounded-full border border-stone-300 px-4 py-2 text-sm font-semibold text-stone-700">
-                    Wave · Pleated · Blackout · Sheer
+                    {dict.categories.curtainStyles}
                   </span>
                 )}
               </div>

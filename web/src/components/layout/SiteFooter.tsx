@@ -31,7 +31,7 @@ export function SiteFooter({
         <div>
           <BrandLogo name={dict.brand} subtitle={dict.hero.eyebrow} />
           <p className="mt-4 max-w-sm text-sm leading-6 text-stone-600">
-            {dict.home.seoBlockBody.slice(0, 160)}…
+            {dict.footerBlurb}
           </p>
           <div className="mt-5 grid gap-2 text-sm font-semibold text-stone-800">
             <a
@@ -40,7 +40,10 @@ export function SiteFooter({
               rel="noopener noreferrer"
               className="hover:text-stone-500"
             >
-              WhatsApp: {siteConfig.phone}
+              {locale === "ar" ? "واتساب" : "WhatsApp"}:{" "}
+              <span dir="ltr" className="inline-block">
+                {siteConfig.phone}
+              </span>
             </a>
             <a
               href={`https://www.instagram.com/${siteConfig.instagram}/`}
@@ -48,13 +51,29 @@ export function SiteFooter({
               rel="noopener noreferrer"
               className="hover:text-stone-500"
             >
-              Instagram: @{siteConfig.instagram}
+              {locale === "ar" ? "إنستغرام" : "Instagram"}:{" "}
+              <span dir="ltr" className="inline-block">
+                @{siteConfig.instagram}
+              </span>
             </a>
-            <p className="text-stone-600">{dict.location.address}</p>
+            <p className="text-stone-600">
+              <span dir="ltr" className="inline-block">
+                33V4 FWR
+              </span>
+              {locale === "ar"
+                ? "، طريق علي بن أبي طالب، الصهاريج، ينبع، المملكة العربية السعودية"
+                : ", Ali Bin Abi Talib Road, Al Saharij, Yanbu, Saudi Arabia"}
+            </p>
           </div>
         </div>
         <nav aria-label="Footer">
-          <p className="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-stone-500">
+          <p
+            className={
+              locale === "ar"
+                ? "mb-3 text-xs font-bold text-stone-500"
+                : "mb-3 text-xs font-bold uppercase tracking-[0.18em] text-stone-500"
+            }
+          >
             {locale === "ar" ? "الموقع" : "Site"}
           </p>
           <ul className="grid gap-2 text-sm font-semibold text-stone-800">
@@ -68,7 +87,13 @@ export function SiteFooter({
           </ul>
         </nav>
         <nav aria-label="Policies">
-          <p className="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-stone-500">
+          <p
+            className={
+              locale === "ar"
+                ? "mb-3 text-xs font-bold text-stone-500"
+                : "mb-3 text-xs font-bold uppercase tracking-[0.18em] text-stone-500"
+            }
+          >
             {locale === "ar" ? "السياسات" : "Policies"}
           </p>
           <ul className="grid gap-2 text-sm font-semibold text-stone-800">

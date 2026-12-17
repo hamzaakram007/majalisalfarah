@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/Button";
 import { trackEvent } from "@/lib/analytics/events";
 import { isLocale, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/dictionaries";
+import { cn } from "@/lib/utils";
 
 export default function CustomizerPage() {
   const params = useParams();
@@ -63,17 +64,18 @@ export default function CustomizerPage() {
     <div className="bg-[#f4eee4]">
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 lg:grid-cols-[0.8fr_1.2fr]">
         <aside className="rounded-[2rem] bg-stone-950 p-8 text-white">
-          <p className="text-sm font-semibold uppercase tracking-[0.22em] text-stone-300">
-            Custom Orders
+          <p
+            className={cn(
+              "text-sm font-semibold text-stone-300",
+              locale === "en" && "uppercase tracking-[0.22em]",
+            )}
+          >
+            {dict.customizer.eyebrow}
           </p>
           <h1 className="mt-4 text-4xl font-black leading-tight">
             {dict.customizer.title}
           </h1>
-          <p className="mt-5 leading-7 text-stone-300">
-            Build sofas, curtains, majlis seating, cushions, pillows, or sofa
-            accessories with ready options or custom measurements. Curtains
-            support wave, pleated, blackout, sheer, and layered types.
-          </p>
+          <p className="mt-5 leading-7 text-stone-300">{dict.customizer.intro}</p>
           <div className="mt-8 grid gap-3 text-sm text-stone-200">
             <span className="rounded-full border border-white/20 px-4 py-2">
               {dict.categories.selfOrder}
@@ -84,9 +86,9 @@ export default function CustomizerPage() {
           </div>
         </aside>
         <section className="rounded-[2rem] bg-[#fffaf1] p-6 shadow-sm ring-1 ring-stone-200 md:p-8">
-      {done ? (
+          {done ? (
             <p className="text-emerald-900">{dict.customizer.success}</p>
-      ) : (
+          ) : (
             <form onSubmit={onSubmit} className="grid gap-4 md:grid-cols-2">
               <input
                 name="name"
@@ -108,63 +110,77 @@ export default function CustomizerPage() {
               />
               <label className="block text-sm font-semibold">
                 {dict.customizer.productType}
-                <select name="productType" className="mt-2 w-full rounded-xl border border-stone-300 bg-white px-4 py-3">
-                  <option>Sofa / كنب</option>
-                  <option>Curtains / ستائر</option>
-                  <option>Majlis / مجلس</option>
-                  <option>Cushions & pillows / مخدات ووسائد</option>
-                  <option>Sofa accessories / إكسسوارات كنب</option>
+                <select
+                  name="productType"
+                  className="mt-2 w-full rounded-xl border border-stone-300 bg-white px-4 py-3"
+                >
+                  {dict.customizer.productTypes.map((option) => (
+                    <option key={option}>{option}</option>
+                  ))}
                 </select>
               </label>
               <label className="block text-sm font-semibold">
                 {dict.customizer.orderMode}
-                <select name="orderMode" className="mt-2 w-full rounded-xl border border-stone-300 bg-white px-4 py-3">
-                  <option>Self-order standard size / طلب مباشر</option>
-                  <option>Custom order by measurements / تفصيل حسب المقاس</option>
+                <select
+                  name="orderMode"
+                  className="mt-2 w-full rounded-xl border border-stone-300 bg-white px-4 py-3"
+                >
+                  {dict.customizer.orderModes.map((option) => (
+                    <option key={option}>{option}</option>
+                  ))}
                 </select>
               </label>
               <label className="block text-sm font-semibold">
                 {dict.customizer.size}
-                <select name="size" className="mt-2 w-full rounded-xl border border-stone-300 bg-white px-4 py-3">
-                  <option>2-Seater / مقعدين</option>
-                  <option>3-Seater / 3 مقاعد</option>
-                  <option>L-Shape / شكل L</option>
-                  <option>Window 140 x 240 cm</option>
-                  <option>Window 200 x 280 cm</option>
-                  <option>Custom measurement / مقاس خاص</option>
+                <select
+                  name="size"
+                  className="mt-2 w-full rounded-xl border border-stone-300 bg-white px-4 py-3"
+                >
+                  {dict.customizer.sizes.map((option) => (
+                    <option key={option}>{option}</option>
+                  ))}
                 </select>
               </label>
               <label className="block text-sm font-semibold">
                 {dict.customizer.curtainType}
-                <select name="curtainType" className="mt-2 w-full rounded-xl border border-stone-300 bg-white px-4 py-3">
-                  <option>Wave / ويف</option>
-                  <option>Pleated / كسرات</option>
-                  <option>Blackout / بلاك آوت</option>
-                  <option>Sheer / شفافة</option>
-                  <option>Layered / طبقات</option>
+                <select
+                  name="curtainType"
+                  className="mt-2 w-full rounded-xl border border-stone-300 bg-white px-4 py-3"
+                >
+                  {dict.customizer.curtainTypes.map((option) => (
+                    <option key={option}>{option}</option>
+                  ))}
                 </select>
               </label>
               <label className="block text-sm font-semibold">
                 {dict.customizer.color}
-                <select name="color" className="mt-2 w-full rounded-xl border border-stone-300 bg-white px-4 py-3">
-                  <option>Warm beige / بيج دافئ</option>
-                  <option>Ivory / عاجي</option>
-                  <option>Olive / زيتوني</option>
-                  <option>Charcoal / فحمي</option>
-                  <option>Custom fabric color / لون خاص</option>
+                <select
+                  name="color"
+                  className="mt-2 w-full rounded-xl border border-stone-300 bg-white px-4 py-3"
+                >
+                  {dict.customizer.colors.map((option) => (
+                    <option key={option}>{option}</option>
+                  ))}
                 </select>
               </label>
               <label className="block text-sm font-semibold">
                 {dict.customizer.fabric}
-                <input name="fabric" type="color" defaultValue="#c9b79f" className="mt-2 h-12 w-full rounded-xl border border-stone-300 bg-white" />
+                <input
+                  name="fabric"
+                  type="color"
+                  defaultValue="#c9b79f"
+                  className="mt-2 h-12 w-full rounded-xl border border-stone-300 bg-white"
+                />
               </label>
               <label className="block text-sm font-semibold">
                 {dict.customizer.foam}
-                <select name="foam" className="mt-2 w-full rounded-xl border border-stone-300 bg-white px-4 py-3">
-                  <option>Soft / ناعم</option>
-                  <option>Medium / متوسط</option>
-                  <option>Hard / صلب</option>
-                  <option>High resilience / عالي المرونة</option>
+                <select
+                  name="foam"
+                  className="mt-2 w-full rounded-xl border border-stone-300 bg-white px-4 py-3"
+                >
+                  {dict.customizer.foamTypes.map((option) => (
+                    <option key={option}>{option}</option>
+                  ))}
                 </select>
               </label>
               <input
@@ -188,7 +204,7 @@ export default function CustomizerPage() {
                 {dict.customizer.submit}
               </Button>
             </form>
-      )}
+          )}
         </section>
       </div>
     </div>
