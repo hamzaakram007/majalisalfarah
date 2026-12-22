@@ -4,7 +4,8 @@ Modern high-quality **3-seater** sofa sets for Majalis Alfarah Shopify store.
 
 - Collection handle: `tagam-qanab`
 - Standard size: **2.20 meter**
-- Pattern matches **Jalsa Qanab**: 15 products × 5 images (front / angle / side / English details / Arabic details)
+- Pattern matches **Jalsa Qanab**: each product has 5 images (front / angle / side / English details / Arabic details)
+- Catalog currently holds 22 products (`MAJ-TQN-01` … `MAJ-TQN-22`)
 
 ## Layout
 
@@ -12,7 +13,7 @@ Modern high-quality **3-seater** sofa sets for Majalis Alfarah Shopify store.
 tagam-qanab/
   products/
     products.json          # catalog definitions
-    images/                # 01-..-15-*-{front,angle,side,detail-en,detail-ar}.jpg
+    images/                # 01-..-22-*-{front,angle,side,detail-en,detail-ar}.jpg
   scripts/
     make_detail_cards.py   # EN/AR callout overlays
     deploy_to_shopify.py   # Admin API create + publish

@@ -166,8 +166,15 @@ def make_ar(p: dict, base: Image.Image) -> Image.Image:
 
 
 def main() -> None:
+    import sys
+
+    only = None
+    if len(sys.argv) > 1:
+        only = {int(x) for x in sys.argv[1].split(",")}
     IMAGES.mkdir(parents=True, exist_ok=True)
     for p in PRODUCTS:
+        if only and p["num"] not in only:
+            continue
         src = IMAGES / f"{p['num']:02d}-{p['slug']}-angle.jpg"
         if not src.exists():
             src = IMAGES / f"{p['num']:02d}-{p['slug']}-front.jpg"
