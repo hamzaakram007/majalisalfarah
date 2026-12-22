@@ -17,11 +17,11 @@ export async function generateMetadata({
   const locale = localeParam as Locale;
   const title =
     locale === "ar"
-      ? "منتجات الكنب والستائر والفوم والمخدات"
+      ? "منتجات القنب والستائر والفوم والمخدات"
       : "Sofas, Curtains, Foam & Accessories";
   const description =
     locale === "ar"
-      ? "تصفح أكثر من 60 منتجاً: كنب، مجالس، ستائر، فوم، مخدات، وإكسسوارات مع طلب مباشر أو تفصيل حسب المقاس."
+      ? "تصفح أكثر من 60 منتجاً: قنب، مجالس، ستائر، فوم، مخدات، وإكسسوارات مع طلب مباشر أو تفصيل حسب المقاس."
       : "Browse 60+ products: sofas, majlis, curtains, foam, cushions, and accessories with self-order or custom sizing.";
   return buildPageMetadata({ locale, title, description, path: "products" });
 }

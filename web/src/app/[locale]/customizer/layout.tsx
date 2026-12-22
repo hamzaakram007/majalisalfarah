@@ -11,10 +11,10 @@ export async function generateMetadata({
   if (!isLocale(localeParam)) return {};
   const locale = localeParam as Locale;
   const title =
-    locale === "ar" ? "طلب مخصص — كنب وستائر" : "Custom Order — Sofas & Curtains";
+    locale === "ar" ? "طلب مخصص — قنب وستائر" : "Custom Order — Sofas & Curtains";
   const description =
     locale === "ar"
-      ? "اطلب كنب أو ستائر أو مجلس أو مخدات بالمقاسات والألوان والأقمشة التي تختارها."
+      ? "اطلب قنب أو ستائر أو مجلس أو مخدات بالمقاسات والألوان والأقمشة التي تختارها."
       : "Request custom sofas, curtains, majlis seating, cushions, or accessories with your sizes, colors, and fabrics.";
   return buildPageMetadata({ locale, title, description, path: "customizer" });
 }

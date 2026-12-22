@@ -101,7 +101,7 @@ export default async function HomePage({
     locale === "ar"
       ? [
           { question: "هل يمكن طلب ستائر بمقاسات وألوان خاصة؟", answer: "نعم، نوفر طلب مباشر بالمقاسات الجاهزة أو تفصيل حسب قياساتك مع اختيار نوع الستارة واللون." },
-          { question: "هل تصنعون كنب ومجالس حسب الطلب؟", answer: "نعم، نصمم الكنب والمجالس حسب المقاس والقماش ونوع الفوم مع خدمة استشارة." },
+          { question: "هل تصنعون قنب ومجالس حسب الطلب؟", answer: "نعم، نصمم القنب والمجالس حسب المقاس والقماش ونوع الفوم مع خدمة استشارة." },
           { question: "ما طرق الدفع المتاحة؟", answer: "الدفع عبر مويسر يدعم مدى وآبل باي والبطاقات." },
         ]
       : [
@@ -114,7 +114,7 @@ export default async function HomePage({
     locale === "ar"
       ? [
           { quote: "ستائر ويف رائعة وجودة التركيب ممتازة.", name: "نورة — ينبع" },
-          { quote: "طقم كنب المجلس تجاوز توقعاتنا من حيث الراحة.", name: "فهد — جدة" },
+          { quote: "طقم قنب المجلس تجاوز توقعاتنا من حيث الراحة.", name: "فهد — جدة" },
         ]
       : [
           { quote: "Beautiful wave curtains and professional installation guidance.", name: "Noura — Yanbu" },
@@ -185,7 +185,7 @@ export default async function HomePage({
               src={brandImages.hero}
               alt={
                 locale === "ar"
-                  ? "كنب وغرفة معيشة فاخرة — مجالس الفرح"
+                  ? "قنب وغرفة معيشة فاخرة — مجالس الفرح"
                   : "Luxury living room sofa — Majalis Alfarah"
               }
               fill
@@ -196,7 +196,7 @@ export default async function HomePage({
             <div className="absolute inset-0 bg-gradient-to-t from-stone-950/50 via-transparent to-transparent" />
             <p className="absolute bottom-6 start-6 end-6 text-sm font-medium text-white/95">
               {locale === "ar"
-                ? "صور احترافية لمنتجات حقيقية — كنب، ستائر، فوم، ومخدات"
+                ? "صور احترافية لمنتجات حقيقية — قنب، ستائر، فوم، ومخدات"
                 : "Showroom-quality photography for sofas, curtains, foam & cushions"}
             </p>
           </div>

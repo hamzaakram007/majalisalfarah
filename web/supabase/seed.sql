@@ -10,7 +10,7 @@ ON CONFLICT (slug) DO NOTHING;
 
 INSERT INTO category_translations (category_id, locale, name, description) VALUES
   ('a0000000-0000-4000-8000-000000000001', 'en', 'Sofas', 'Custom Saudi sofa sets'),
-  ('a0000000-0000-4000-8000-000000000001', 'ar', 'كنب', 'طقم كنب سعودي حسب الطلب'),
+  ('a0000000-0000-4000-8000-000000000001', 'ar', 'قنب', 'طقم قنب سعودي حسب الطلب'),
   ('a0000000-0000-4000-8000-000000000002', 'en', 'Foam', 'High-density foam blocks'),
   ('a0000000-0000-4000-8000-000000000002', 'ar', 'فوم', 'فوم عالي الكثافة'),
   ('a0000000-0000-4000-8000-000000000003', 'en', 'Majlis', 'Majlis decor and seating'),
@@ -18,9 +18,9 @@ INSERT INTO category_translations (category_id, locale, name, description) VALUE
   ('a0000000-0000-4000-8000-000000000004', 'en', 'Curtains', 'Wave, pleated, blackout, sheer, and layered curtains'),
   ('a0000000-0000-4000-8000-000000000004', 'ar', 'ستائر', 'ستائر ويف وبلاك آوت وشفافة وطبقات'),
   ('a0000000-0000-4000-8000-000000000005', 'en', 'Cushions & Pillows', 'Sofa cushions, pillows, and fabric accents'),
-  ('a0000000-0000-4000-8000-000000000005', 'ar', 'مخدات ووسائد', 'مخدات للكنب ووسائد ديكور'),
+  ('a0000000-0000-4000-8000-000000000005', 'ar', 'مخدات ووسائد', 'مخدات للقنب ووسائد ديكور'),
   ('a0000000-0000-4000-8000-000000000006', 'en', 'Accessories', 'Sofa care, styling, and living room add-ons'),
-  ('a0000000-0000-4000-8000-000000000006', 'ar', 'إكسسوارات', 'عناية وتنسيق وإضافات للكنب')
+  ('a0000000-0000-4000-8000-000000000006', 'ar', 'إكسسوارات', 'عناية وتنسيق وإضافات للقنب')
 ON CONFLICT DO NOTHING;
 
 INSERT INTO products (id, slug, category_id, price_sar, stock, is_featured, image_url) VALUES
@@ -35,7 +35,7 @@ ON CONFLICT (slug) DO NOTHING;
 
 INSERT INTO product_translations (product_id, locale, name, description) VALUES
   ('b0000000-0000-4000-8000-000000000001', 'en', 'Luxury Sofa Set', 'Premium custom Saudi sofa set since 1990.'),
-  ('b0000000-0000-4000-8000-000000000001', 'ar', 'طقم كنب فاخر', 'طقم كنب سعودي فاخر حسب الطلب منذ 1990.'),
+  ('b0000000-0000-4000-8000-000000000001', 'ar', 'طقم قنب فاخر', 'طقم قنب سعودي فاخر حسب الطلب منذ 1990.'),
   ('b0000000-0000-4000-8000-000000000002', 'en', 'Foam Block 20cm', 'High-density foam block, 20cm thickness.'),
   ('b0000000-0000-4000-8000-000000000002', 'ar', 'فوم ٢٠ سم', 'كتلة فوم عالية الكثافة بسمك ٢٠ سم.'),
   ('b0000000-0000-4000-8000-000000000003', 'en', 'Majlis Corner Set', 'Complete majlis corner seating package.'),
@@ -45,9 +45,9 @@ INSERT INTO product_translations (product_id, locale, name, description) VALUES
   ('b0000000-0000-4000-8000-000000000005', 'en', 'Blackout Pleated Curtains', 'Thermal blackout curtains with pleated, eyelet, and track options for bedrooms and majlis rooms.'),
   ('b0000000-0000-4000-8000-000000000005', 'ar', 'ستائر بلاك آوت بكسرات', 'ستائر عازلة للغرف والمجالس بخيارات كسرات وحلقات ومسارات.'),
   ('b0000000-0000-4000-8000-000000000006', 'en', 'Sofa Cushion & Pillow Set', 'Layered cushions and pillows in boucle, linen, velvet, and patterned fabrics.'),
-  ('b0000000-0000-4000-8000-000000000006', 'ar', 'طقم مخدات ووسائد للكنب', 'مخدات ووسائد متناسقة من البوكليه والكتان والمخمل والأقمشة المزخرفة.'),
+  ('b0000000-0000-4000-8000-000000000006', 'ar', 'طقم مخدات ووسائد للقنب', 'مخدات ووسائد متناسقة من البوكليه والكتان والمخمل والأقمشة المزخرفة.'),
   ('b0000000-0000-4000-8000-000000000007', 'en', 'Sofa Care Accessories', 'Coordinated arm trays, fabric care kits, leg protectors, and styling accessories.'),
-  ('b0000000-0000-4000-8000-000000000007', 'ar', 'إكسسوارات العناية بالكنب', 'صواني ذراع الكنب وأدوات العناية بالقماش وحمايات الأرجل وإكسسوارات التنسيق.')
+  ('b0000000-0000-4000-8000-000000000007', 'ar', 'إكسسوارات العناية بالقنب', 'صواني ذراع القنب وأدوات العناية بالقماش وحمايات الأرجل وإكسسوارات التنسيق.')
 ON CONFLICT DO NOTHING;
 
 INSERT INTO blog_posts (id, slug, published, published_at, image_url) VALUES

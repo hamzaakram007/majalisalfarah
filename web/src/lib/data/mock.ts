@@ -68,8 +68,8 @@ const productDefinitions: ProductDefinition[] = [
       description: "Premium custom Saudi sofa set with tailored fabric options.",
     },
     ar: {
-      name: "طقم كنب فاخر",
-      description: "طقم كنب سعودي فاخر مع خيارات قماش حسب الطلب.",
+      name: "طقم قنب فاخر",
+      description: "طقم قنب سعودي فاخر مع خيارات قماش حسب الطلب.",
     },
   },
   {
@@ -81,7 +81,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1493663284031-b7e3aefcae8e"),
     category_slug: "sofas",
     en: { name: "Modern Three-Seat Sofa", description: "Clean-lined three-seat sofa for living rooms and majlis lounges." },
-    ar: { name: "كنب مودرن بثلاثة مقاعد", description: "كنب بثلاثة مقاعد بخطوط عصرية للمجالس وغرف المعيشة." },
+    ar: { name: "قنب مودرن بثلاثة مقاعد", description: "قنب بثلاثة مقاعد بخطوط عصرية للمجالس وغرف المعيشة." },
   },
   {
     index: 3,
@@ -92,7 +92,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1616486338812-3dadae4b4ace"),
     category_slug: "sofas",
     en: { name: "L-Shape Family Sofa", description: "Large sectional sofa with comfortable deep seating and washable fabrics." },
-    ar: { name: "كنب عائلي حرف L", description: "كنب زاوية واسع بجلسة عميقة وأقمشة قابلة للتنظيف." },
+    ar: { name: "قنب عائلي حرف L", description: "قنب زاوية واسع بجلسة عميقة وأقمشة قابلة للتنظيف." },
   },
   {
     index: 4,
@@ -103,7 +103,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1586023492125-27b2c045efd7"),
     category_slug: "sofas",
     en: { name: "Boucle Lounge Sofa", description: "Soft boucle sofa with a sculptural silhouette and premium foam." },
-    ar: { name: "كنب بوكليه للاسترخاء", description: "كنب بوكليه ناعم بتصميم منحني وفوم فاخر." },
+    ar: { name: "قنب بوكليه للاسترخاء", description: "قنب بوكليه ناعم بتصميم منحني وفوم فاخر." },
   },
   {
     index: 5,
@@ -114,7 +114,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1540574163026-643ea20ade25"),
     category_slug: "sofas",
     en: { name: "Compact Apartment Sofa", description: "Space-saving two-seat sofa for apartments, offices, and guest rooms." },
-    ar: { name: "كنب صغير للشقق", description: "كنب بمقعدين موفر للمساحة للشقق والمكاتب وغرف الضيوف." },
+    ar: { name: "قنب صغير للشقق", description: "قنب بمقعدين موفر للمساحة للشقق والمكاتب وغرف الضيوف." },
   },
   {
     index: 6,
@@ -125,7 +125,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1618220179428-22790b461013"),
     category_slug: "sofas",
     en: { name: "Low Majlis Sofa", description: "Low-profile majlis sofa designed for traditional Saudi hospitality." },
-    ar: { name: "كنب مجلس منخفض", description: "كنب مجلس منخفض مصمم للضيافة السعودية التقليدية." },
+    ar: { name: "قنب مجلس منخفض", description: "قنب مجلس منخفض مصمم للضيافة السعودية التقليدية." },
   },
   {
     index: 7,
@@ -136,7 +136,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1567016376408-0226e4d0c1ea"),
     category_slug: "sofas",
     en: { name: "Velvet Accent Sofa", description: "Statement velvet sofa available in olive, sand, charcoal, and navy." },
-    ar: { name: "كنب مخمل مميز", description: "كنب مخمل أنيق بألوان زيتوني ورملي وفحمي وكحلي." },
+    ar: { name: "قنب مخمل مميز", description: "قنب مخمل أنيق بألوان زيتوني ورملي وفحمي وكحلي." },
   },
   {
     index: 8,
@@ -147,7 +147,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1519961655809-34fa156820ff"),
     category_slug: "sofas",
     en: { name: "Classic Rolled-Arm Sofa", description: "Timeless rolled-arm sofa with firm support and elegant stitching." },
-    ar: { name: "كنب كلاسيكي بأذرع مستديرة", description: "كنب كلاسيكي فاخر بدعم ثابت وخياطة أنيقة." },
+    ar: { name: "قنب كلاسيكي بأذرع مستديرة", description: "قنب كلاسيكي فاخر بدعم ثابت وخياطة أنيقة." },
   },
   {
     index: 9,
@@ -158,7 +158,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1600607687920-4e2a09cf159d"),
     category_slug: "sofas",
     en: { name: "Recliner Sofa Set", description: "Comfort recliner sofa set for family rooms and home cinema corners." },
-    ar: { name: "طقم كنب استرخاء", description: "طقم كنب استرخاء لغرف العائلة وزوايا السينما المنزلية." },
+    ar: { name: "طقم قنب استرخاء", description: "طقم قنب استرخاء لغرف العائلة وزوايا السينما المنزلية." },
   },
   {
     index: 10,
@@ -169,7 +169,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1618221195710-dd6b41faaea6"),
     category_slug: "sofas",
     en: { name: "Custom Modular Sofa", description: "Build-your-own modular sofa with configurable corners, lengths, and fabrics." },
-    ar: { name: "كنب وحدات حسب الطلب", description: "كنب وحدات قابل للتخصيص بالزوايا والأطوال والأقمشة." },
+    ar: { name: "قنب وحدات حسب الطلب", description: "قنب وحدات قابل للتخصيص بالزوايا والأطوال والأقمشة." },
   },
   {
     index: 11,
@@ -191,7 +191,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1604147706283-d7119b5b822c"),
     category_slug: "foam",
     en: { name: "High-Density Foam Sheet", description: "Durable foam sheet for sofa seats, repairs, and upholstery projects." },
-    ar: { name: "لوح فوم عالي الكثافة", description: "لوح فوم متين لمقاعد الكنب والصيانة والتنجيد." },
+    ar: { name: "لوح فوم عالي الكثافة", description: "لوح فوم متين لمقاعد القنب والصيانة والتنجيد." },
   },
   {
     index: 13,
@@ -213,7 +213,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1598300042247-d088f8ab3a91"),
     category_slug: "foam",
     en: { name: "Firm Seat Foam Core", description: "Firm support foam core for long-lasting sofa seat structure." },
-    ar: { name: "قلب فوم صلب للمقاعد", description: "قلب فوم صلب لدعم مقاعد الكنب لفترة طويلة." },
+    ar: { name: "قلب فوم صلب للمقاعد", description: "قلب فوم صلب لدعم مقاعد القنب لفترة طويلة." },
   },
   {
     index: 15,
@@ -257,7 +257,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1586023492125-27b2c045efd7"),
     category_slug: "foam",
     en: { name: "Custom-Cut Foam Kit", description: "Made-to-measure foam kit for sofa restoration and cushion replacement." },
-    ar: { name: "طقم فوم بقص مخصص", description: "طقم فوم بالمقاس لترميم الكنب وتبديل الوسائد." },
+    ar: { name: "طقم فوم بقص مخصص", description: "طقم فوم بالمقاس لترميم القنب وتبديل الوسائد." },
   },
   {
     index: 19,
@@ -510,7 +510,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1584100936595-c0654b55a2e2"),
     category_slug: "cushions",
     en: { name: "Sofa Cushion & Pillow Set", description: "Layered cushions and pillows in boucle, linen, velvet, and patterned fabrics." },
-    ar: { name: "طقم مخدات ووسائد للكنب", description: "مخدات ووسائد متناسقة من البوكليه والكتان والمخمل والأقمشة المزخرفة." },
+    ar: { name: "طقم مخدات ووسائد للقنب", description: "مخدات ووسائد متناسقة من البوكليه والكتان والمخمل والأقمشة المزخرفة." },
   },
   {
     index: 42,
@@ -521,7 +521,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1615874959474-d609969a20ed"),
     category_slug: "cushions",
     en: { name: "Velvet Throw Pillows", description: "Soft velvet pillows in jewel tones and neutrals for sofa styling." },
-    ar: { name: "وسائد مخمل للديكور", description: "وسائد مخمل ناعمة بألوان فاخرة وحيادية لتنسيق الكنب." },
+    ar: { name: "وسائد مخمل للديكور", description: "وسائد مخمل ناعمة بألوان فاخرة وحيادية لتنسيق القنب." },
   },
   {
     index: 43,
@@ -543,7 +543,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1555041469-a586c61ea9bc"),
     category_slug: "cushions",
     en: { name: "Bolster Pillow Set", description: "Long bolster pillows for majlis sides, sofas, and daybeds." },
-    ar: { name: "طقم مخدات اسطوانية", description: "مخدات طويلة لمساند المجالس والكنب والأسرة النهارية." },
+    ar: { name: "طقم مخدات اسطوانية", description: "مخدات طويلة لمساند المجالس والقنب والأسرة النهارية." },
   },
   {
     index: 45,
@@ -620,7 +620,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1586023492125-27b2c045efd7"),
     category_slug: "accessories",
     en: { name: "Sofa Care Accessories", description: "Coordinated arm trays, fabric care kits, leg protectors, and styling accessories." },
-    ar: { name: "إكسسوارات العناية بالكنب", description: "صواني ذراع الكنب وأدوات العناية بالقماش وحمايات الأرجل وإكسسوارات التنسيق." },
+    ar: { name: "إكسسوارات العناية بالقنب", description: "صواني ذراع القنب وأدوات العناية بالقماش وحمايات الأرجل وإكسسوارات التنسيق." },
   },
   {
     index: 52,
@@ -631,7 +631,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1532372320572-cda25653a694"),
     category_slug: "accessories",
     en: { name: "Wooden Sofa Arm Tray", description: "Slip-on wooden tray for drinks, remotes, and small accessories." },
-    ar: { name: "صينية ذراع كنب خشبية", description: "صينية خشبية تثبت على ذراع الكنب للمشروبات والريموت والإكسسوارات." },
+    ar: { name: "صينية ذراع قنب خشبية", description: "صينية خشبية تثبت على ذراع القنب للمشروبات والريموت والإكسسوارات." },
   },
   {
     index: 53,
@@ -653,7 +653,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1556228720-195a672e8a03"),
     category_slug: "accessories",
     en: { name: "Sofa Leg Protectors", description: "Floor-safe protectors for sofa legs and heavy living room furniture." },
-    ar: { name: "حمايات أرجل الكنب", description: "حمايات آمنة للأرضيات لأرجل الكنب والأثاث الثقيل." },
+    ar: { name: "حمايات أرجل القنب", description: "حمايات آمنة للأرضيات لأرجل القنب والأثاث الثقيل." },
   },
   {
     index: 55,
@@ -664,7 +664,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1519710164239-da123dc03ef4"),
     category_slug: "accessories",
     en: { name: "Decorative Throw Blanket", description: "Soft throw blanket for layered sofa styling and guest comfort." },
-    ar: { name: "بطانية ديكور للكنب", description: "بطانية ناعمة لتنسيق الكنب وراحة الضيوف." },
+    ar: { name: "بطانية ديكور للقنب", description: "بطانية ناعمة لتنسيق القنب وراحة الضيوف." },
   },
   {
     index: 56,
@@ -686,7 +686,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1620626011761-996317b8d101"),
     category_slug: "accessories",
     en: { name: "Sofa Cleaning Kit", description: "Gentle upholstery cleaner, brush, cloth, and care instructions." },
-    ar: { name: "طقم تنظيف الكنب", description: "منظف لطيف للتنجيد مع فرشاة وقماش وتعليمات العناية." },
+    ar: { name: "طقم تنظيف القنب", description: "منظف لطيف للتنجيد مع فرشاة وقماش وتعليمات العناية." },
   },
   {
     index: 58,
@@ -697,7 +697,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1513506003901-1e6a229e2d15"),
     category_slug: "accessories",
     en: { name: "Side Table Set", description: "Two-piece side table set for sofa corners and majlis service." },
-    ar: { name: "طقم طاولات جانبية", description: "طقم طاولتين جانبيتين لزوايا الكنب وخدمة المجلس." },
+    ar: { name: "طقم طاولات جانبية", description: "طقم طاولتين جانبيتين لزوايا القنب وخدمة المجلس." },
   },
   {
     index: 59,
@@ -708,7 +708,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1507473885765-e6ed057f782c"),
     category_slug: "accessories",
     en: { name: "Accent Floor Lamp", description: "Warm floor lamp that completes sofa corners and reading areas." },
-    ar: { name: "مصباح أرضي ديكوري", description: "مصباح أرضي دافئ يكمل زوايا الكنب ومناطق القراءة." },
+    ar: { name: "مصباح أرضي ديكوري", description: "مصباح أرضي دافئ يكمل زوايا القنب ومناطق القراءة." },
   },
   {
     index: 60,
@@ -719,7 +719,7 @@ const productDefinitions: ProductDefinition[] = [
     image_url: img("photo-1604147706283-d7119b5b822c"),
     category_slug: "accessories",
     en: { name: "Fabric Swatch Book", description: "Curated fabric swatches for choosing sofa, curtain, and cushion colors." },
-    ar: { name: "دفتر عينات الأقمشة", description: "عينات أقمشة مختارة لاختيار ألوان الكنب والستائر والمخدات." },
+    ar: { name: "دفتر عينات الأقمشة", description: "عينات أقمشة مختارة لاختيار ألوان القنب والستائر والمخدات." },
   },
 ];
 
@@ -908,8 +908,8 @@ const categories: Record<Locale, CategoryWithTranslation[]> = {
       id: "a0000000-0000-4000-8000-000000000001",
       slug: "sofas",
       sort_order: 1,
-      name: "كنب",
-      description: "أطقم كنب سعودية حسب المقاس والقماش.",
+      name: "قنب",
+      description: "أطقم قنب سعودية حسب المقاس والقماش.",
     },
     {
       id: "a0000000-0000-4000-8000-000000000002",
@@ -938,7 +938,7 @@ const categories: Record<Locale, CategoryWithTranslation[]> = {
       slug: "cushions",
       sort_order: 5,
       name: "مخدات ووسائد",
-      description: "مخدات للكنب ووسائد ديكور ولمسات قماشية.",
+      description: "مخدات للقنب ووسائد ديكور ولمسات قماشية.",
     },
     {
       id: "a0000000-0000-4000-8000-000000000006",

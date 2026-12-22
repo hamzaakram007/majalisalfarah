@@ -74,11 +74,11 @@ export function buildPageMetadata({
 export function homeMetadata(locale: Locale): Metadata {
   const title =
     locale === "ar"
-      ? "أثاث وكنب وستائر حسب الطلب في السعودية"
+      ? "أثاث وقنب وستائر حسب الطلب في السعودية"
       : "Custom Sofas, Curtains & Majlis Furniture";
   const description =
     locale === "ar"
-      ? "مجالس الفرح: كنب سعودي، ستائر بمقاسات وألوان متعددة، فوم، مخدات، وديكور مجالس منذ 1990. طلب مباشر أو تفصيل حسب المقاس."
+      ? "مجالس الفرح: قنب سعودي، ستائر بمقاسات وألوان متعددة، فوم، مخدات، وديكور مجالس منذ 1990. طلب مباشر أو تفصيل حسب المقاس."
       : defaultDescriptions.en;
   return buildPageMetadata({ locale, title, description, path: "" });
 }
