@@ -50,5 +50,5 @@ export const seoKeywords = {
 
 export const defaultDescriptions = {
   en: "Majalis Alfarah — custom Saudi sofas, majlis seating, curtains, foam, cushions, and home decor since 1990. Visit our Yanbu showroom or request a custom quote online.",
-  ar: "مجالس الفرح — كنب ومجالس وستائر وفوم ومخدات وديكور منزلي حسب الطلب منذ 1990. زر معرضنا في ينبع أو اطلب عرض سعر أونلاين.",
+  ar: "مجالس الفرح — كنب ومجالس وستائر وفوم ومخدات وديكور منزلي حسب الطلب منذ 1990. زر معرضنا في ينبع أو اطلب عرض سعر عبر الإنترنت.",
 };

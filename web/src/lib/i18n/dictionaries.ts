@@ -17,11 +17,11 @@ const en = {
   },
   hero: {
     title: "Furniture & Sofas",
-    arabicTitle: "أثاثك أداتك",
+    tagline: "Crafted for Saudi homes",
     eyebrow: "Kingdom of Saudi Arabia",
     subtitle:
       "Warm custom seating, curtains, cushions, foam, and decor crafted for Saudi homes.",
-    cta: "Shop Now الآن",
+    cta: "Shop Now",
     customCta: "Custom Order",
   },
   featured: "Popular Picks",
@@ -30,18 +30,27 @@ const en = {
     sofas: "Sofas",
     foam: "Foam",
     decor: "Home Decor",
+    majlis: "Majlis Decor",
     curtains: "Curtains",
     cushions: "Cushions & Pillows",
     accessories: "Accessories",
     custom: "Custom Designs",
     selfOrder: "Self-order sizes and colors",
     customOrder: "Custom measurements available",
+    curtainStyles: "Wave · Pleated · Blackout · Sheer",
+    sofaSub: "Ready & custom seating",
+    foamSub: "Cut to your size",
+    majlisSub: "Hospitality packages",
+    curtainsSub: "Wave, blackout & more",
+    customSub: "Design your own",
   },
   customSection: {
     title: "Custom Sofa & Curtain Designs",
     body: "Create your own sofa, majlis, or curtain set from fabric, size, color, and comfort preferences.",
   },
   footer: "© 2026 Majalis Alfarah. All rights reserved.",
+  footerBlurb:
+    "Custom Saudi sofas, majlis seating, curtains, foam, cushions, and home decor since 1990.",
   products: {
     title: "Our Products",
     addToCart: "Add to Cart",
@@ -74,6 +83,9 @@ const en = {
   },
   customizer: {
     title: "Custom Order Studio",
+    eyebrow: "Custom Orders",
+    intro:
+      "Build sofas, curtains, majlis seating, cushions, pillows, or sofa accessories with ready options or custom measurements. Curtains support wave, pleated, blackout, sheer, and layered types.",
     productType: "What are you ordering?",
     orderMode: "Order Mode",
     size: "Choose Size",
@@ -86,6 +98,34 @@ const en = {
     notes: "Notes",
     submit: "Request Quote",
     success: "Quote request submitted. We will contact you soon.",
+    productTypes: [
+      "Sofa",
+      "Curtains",
+      "Majlis",
+      "Cushions & pillows",
+      "Sofa accessories",
+    ],
+    orderModes: [
+      "Self-order standard size",
+      "Custom order by measurements",
+    ],
+    sizes: [
+      "2-Seater",
+      "3-Seater",
+      "L-Shape",
+      "Window 140 x 240 cm",
+      "Window 200 x 280 cm",
+      "Custom measurement",
+    ],
+    curtainTypes: ["Wave", "Pleated", "Blackout", "Sheer", "Layered"],
+    colors: [
+      "Warm beige",
+      "Ivory",
+      "Olive",
+      "Charcoal",
+      "Custom fabric color",
+    ],
+    foamTypes: ["Soft", "Medium", "Hard", "High resilience"],
   },
   callback: {
     title: "Request a Callback",
@@ -157,7 +197,7 @@ const ar: typeof en = {
     products: "المنتجات",
     gallery: "المعرض",
     rewards: "الولاء",
-    callback: "اتصل بنا",
+    callback: "اطلب اتصالاً",
     blog: "المدونة",
     customizer: "صمم كنبك",
     cart: "السلة",
@@ -166,11 +206,11 @@ const ar: typeof en = {
     localeSwitch: "English",
   },
   hero: {
-    title: "Furniture & Sofas",
-    arabicTitle: "أثاثك أداتك",
+    title: "أثاث وكنب",
+    tagline: "مصمم للبيوت السعودية",
     eyebrow: "المملكة العربية السعودية",
     subtitle: "كنب وستائر ومخدات وفوم وديكور بتصميم دافئ يناسب البيت السعودي.",
-    cta: "Shop Now الآن",
+    cta: "تسوق الآن",
     customCta: "طلب مخصص",
   },
   featured: "المنتجات المميزة",
@@ -179,18 +219,27 @@ const ar: typeof en = {
     sofas: "كنب",
     foam: "فوم",
     decor: "ديكور المنزل",
+    majlis: "ديكور المجالس",
     curtains: "ستائر",
     cushions: "مخدات ووسائد",
     accessories: "إكسسوارات",
     custom: "تصاميم مخصصة",
     selfOrder: "طلب مباشر بالمقاسات والألوان",
     customOrder: "قياسات خاصة حسب الطلب",
+    curtainStyles: "ويف · كسرات · بلاك آوت · شفافة",
+    sofaSub: "جلسات جاهزة ومخصصة",
+    foamSub: "قص حسب مقاسك",
+    majlisSub: "باقات للضيافة",
+    curtainsSub: "ويف وبلاك آوت والمزيد",
+    customSub: "صمّم طلبك بنفسك",
   },
   customSection: {
     title: "تصاميم كنب وستائر مخصصة",
     body: "صمم كنبك أو مجلسك أو ستائرك حسب القماش والمقاس واللون ودرجة الراحة.",
   },
   footer: "© 2026 مجالس الفرح. جميع الحقوق محفوظة.",
+  footerBlurb:
+    "كنب ومجالس وستائر وفوم ومخدات وديكور منزلي حسب الطلب منذ 1990.",
   products: {
     title: "منتجاتنا",
     addToCart: "أضف للسلة",
@@ -217,12 +266,15 @@ const ar: typeof en = {
   },
   loyalty: {
     title: "برنامج الولاء",
-    intro: "اكسب نقاطاً مع كل عملية شراء واستبدلها بخصومات.",
+    intro: "اكسب نقاطًا مع كل عملية شراء واستبدلها بخصومات أو ترقيات مخصصة.",
     rule1: "نقطة واحدة لكل 100 ريال",
     rule2: "خصم 10% عند 200 نقطة",
   },
   customizer: {
     title: "استوديو الطلب المخصص",
+    eyebrow: "طلبات مخصصة",
+    intro:
+      "صمّم الكنب والستائر وجلس المجالس والمخدات والوسائد وإكسسوارات الكنب بخيارات جاهزة أو بقياسات خاصة. الستائر تدعم ويف وكسرات وبلاك آوت وشفافة وطبقات.",
     productType: "ما نوع الطلب؟",
     orderMode: "طريقة الطلب",
     size: "اختر المقاس",
@@ -234,16 +286,35 @@ const ar: typeof en = {
     city: "مدينة التوصيل",
     notes: "ملاحظات",
     submit: "طلب عرض سعر",
-    success: "تم إرسال طلب العرض. سنتواصل معك قريباً.",
+    success: "تم إرسال طلب العرض. سنتواصل معك قريبًا.",
+    productTypes: [
+      "كنب",
+      "ستائر",
+      "مجلس",
+      "مخدات ووسائد",
+      "إكسسوارات كنب",
+    ],
+    orderModes: ["طلب مباشر بمقاس جاهز", "تفصيل حسب المقاس"],
+    sizes: [
+      "مقعدان",
+      "ثلاثة مقاعد",
+      "شكل L",
+      "نافذة 140 × 240 سم",
+      "نافذة 200 × 280 سم",
+      "مقاس خاص",
+    ],
+    curtainTypes: ["ويف", "كسرات", "بلاك آوت", "شفافة", "طبقات"],
+    colors: ["بيج دافئ", "عاجي", "زيتوني", "فحمي", "لون قماش خاص"],
+    foamTypes: ["ناعم", "متوسط", "صلب", "عالي المرونة"],
   },
   callback: {
-    title: "اطلب اتصال",
+    title: "اطلب اتصالًا",
     name: "الاسم",
     phone: "الجوال",
     time: "الوقت المفضل",
     message: "رسالة",
     submit: "إرسال",
-    success: "سنتصل بك قريباً.",
+    success: "سنتصل بك قريبًا.",
   },
   location: {
     title: "زور معرضنا",
@@ -261,7 +332,7 @@ const ar: typeof en = {
   },
   orderTrack: { title: "تتبع الطلب", number: "رقم الطلب" },
   trust: {
-    years: "+30 عاماً",
+    years: "+30 عامًا",
     yearsDesc: "صناعة أثاث سعودي منذ 1990",
     delivery: "توصيل داخل المملكة",
     deliveryDesc: "معرض ينبع وشحن لمدن السعودية",
@@ -271,18 +342,18 @@ const ar: typeof en = {
     paymentsDesc: "مدى وآبل باي والبطاقات عبر مويسر",
   },
   home: {
-    bestSellers: "الأكثر مبيعاً",
+    bestSellers: "الأكثر مبيعًا",
     whyUs: "لماذا مجالس الفرح",
     testimonials: "آراء العملاء",
     showroom: "زورنا أو تواصل معنا",
-    seoBlockTitle: "أثاث و تشطيبات منزلية سعودية",
+    seoBlockTitle: "أثاث وتشطيبات منزلية سعودية",
     seoBlockBody:
-      "تسوق كنب حسب الطلب، مجالس، ستائر ويف وبلاك آوت، فوم عالي الكثافة، مخدات، وسائد، وإكسسوارات الكنب. طلب مباشر بالمقاسات الجاهزة أو إرسال القياسات للتفصيل في السعودية.",
+      "تسوق كنب حسب الطلب، ومجالس، وستائر ويف وبلاك آوت، وفوم عالي الكثافة، ومخدات، ووسائد، وإكسسوارات الكنب. اطلب بالمقاسات الجاهزة أو أرسل القياسات للتفصيل في السعودية.",
     faqTitle: "الأسئلة الشائعة",
   },
   product: {
-    related: "قد يعجبك أيضاً",
-    deliveryNote: "التوصيل داخل المملكة. الطلبات المخصصة قد تستغرق 2–4 أسابيع.",
+    related: "قد يعجبك أيضًا",
+    deliveryNote: "التوصيل داخل المملكة. الطلبات المخصصة قد تستغرق من أسبوعين إلى أربعة أسابيع.",
     whatsappQuote: "عرض سعر عبر واتساب",
     specs: "مميزات المنتج",
     selectVariant: "اختر اللون / الخيار",
@@ -295,7 +366,7 @@ const ar: typeof en = {
     methodsTitle: "خيارات دفع مناسبة للسعودية",
     methods: "يمكن تفعيل مدى وآبل باي وفيزا وماستركارد وSTC Pay عند إعداد حساب الدفع الإنتاجي.",
     customNote: "الكنب والستائر والمجالس والفوم حسب الطلب قد تحتاج اعتماد عرض سعر أو عربون قبل بدء التصنيع.",
-    deliveryNote: "المنتجات الجاهزة تشحن أسرع؛ أما الطلبات المخصصة فقد تستغرق 2-4 أسابيع بعد التأكيد.",
+    deliveryNote: "المنتجات الجاهزة تشحن أسرع؛ أما الطلبات المخصصة فقد تستغرق من أسبوعين إلى أربعة أسابيع بعد التأكيد.",
   },
 };
 
@@ -306,3 +377,29 @@ export function getDictionary(locale: Locale) {
 }
 
 export type Dictionary = typeof en;
+
+const categorySlugKeys: Record<
+  string,
+  keyof Dictionary["categories"]
+> = {
+  sofas: "sofas",
+  foam: "foam",
+  majlis: "majlis",
+  curtains: "curtains",
+  cushions: "cushions",
+  accessories: "accessories",
+  decor: "decor",
+  custom: "custom",
+};
+
+/** Localized category label for a product/category slug (never shows raw English slug on Arabic). */
+export function categoryLabel(
+  dict: Dictionary,
+  slug: string | null | undefined,
+): string {
+  if (!slug) return "";
+  const key = categorySlugKeys[slug];
+  if (!key) return slug;
+  const value = dict.categories[key];
+  return typeof value === "string" ? value : slug;
+}
