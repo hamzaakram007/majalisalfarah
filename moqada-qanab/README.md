@@ -2,12 +2,12 @@
 
 Modern low-profile sofa collection for [majalisalfarah.shop](https://majalisalfarah.shop/collections/moqada-qanab).
 
-Deployed the same way as **Jalsa Qanab**: 15 products × 5 images (front, angle, side, English detail, Arabic detail).
+Deployed the same way as **Jalsa Qanab**: 22 products × 5 images (front, angle, side, English detail, Arabic detail).
 
 ## Contents
 
 - `products/products.json` — catalog (EN/AR names, specs, prices, SKUs)
-- `products/images/` — 75 product images (1152×864)
+- `products/images/` — 110 product images (1152×864)
 - `products/references/` — style reference photos
 - `scripts/make_detail_cards.py` — EN/AR labeled detail overlays
 - `scripts/deploy_shopify.py` — Shopify Admin API deploy
@@ -26,7 +26,7 @@ All descriptions highlight: **special cotton wool in the back seat for comfort**
 
 ## SKUs
 
-`MAJ-MQN-01` … `MAJ-MQN-15`
+`MAJ-MQN-01` … `MAJ-MQN-22`
 
 ## Redeploy
 
