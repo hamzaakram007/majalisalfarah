@@ -133,5 +133,68 @@
     "admin_url": "https://admin.shopify.com/store/0uekra-zs/products/15655248298283",
     "store_url": "https://majalisalfarah.shop/products/graphite-marble-shelf-jalsa-qanab",
     "status": "updated"
+  },
+  {
+    "id": "16",
+    "slug": "pearl-rollarm-chaise-l",
+    "product_id": 15676858171691,
+    "handle": "pearl-rollarm-chaise-l-jalsa-qanab",
+    "admin_url": "https://admin.shopify.com/store/0uekra-zs/products/15676858171691",
+    "store_url": "https://majalisalfarah.shop/products/pearl-rollarm-chaise-l-jalsa-qanab",
+    "status": "created"
+  },
+  {
+    "id": "17",
+    "slug": "pebble-cream-lounge",
+    "product_id": 15676858335531,
+    "handle": "pebble-cream-lounge-jalsa-qanab",
+    "admin_url": "https://admin.shopify.com/store/0uekra-zs/products/15676858335531",
+    "store_url": "https://majalisalfarah.shop/products/pebble-cream-lounge-jalsa-qanab",
+    "status": "created"
+  },
+  {
+    "id": "18",
+    "slug": "ivory-chaise-block",
+    "product_id": 15676858499371,
+    "handle": "ivory-chaise-block-jalsa-qanab",
+    "admin_url": "https://admin.shopify.com/store/0uekra-zs/products/15676858499371",
+    "store_url": "https://majalisalfarah.shop/products/ivory-chaise-block-jalsa-qanab",
+    "status": "created"
+  },
+  {
+    "id": "19",
+    "slug": "sand-square-arm-l",
+    "product_id": 15676858663211,
+    "handle": "sand-square-arm-l-jalsa-qanab",
+    "admin_url": "https://admin.shopify.com/store/0uekra-zs/products/15676858663211",
+    "store_url": "https://majalisalfarah.shop/products/sand-square-arm-l-jalsa-qanab",
+    "status": "created"
+  },
+  {
+    "id": "20",
+    "slug": "mocha-cylinder-l",
+    "product_id": 15676858827051,
+    "handle": "mocha-cylinder-l-jalsa-qanab",
+    "admin_url": "https://admin.shopify.com/store/0uekra-zs/products/15676858827051",
+    "store_url": "https://majalisalfarah.shop/products/mocha-cylinder-l-jalsa-qanab",
+    "status": "created"
+  },
+  {
+    "id": "21",
+    "slug": "speckle-tweed-chaise",
+    "product_id": 15676859121963,
+    "handle": "speckle-tweed-chaise-jalsa-qanab",
+    "admin_url": "https://admin.shopify.com/store/0uekra-zs/products/15676859121963",
+    "store_url": "https://majalisalfarah.shop/products/speckle-tweed-chaise-jalsa-qanab",
+    "status": "created"
+  },
+  {
+    "id": "22",
+    "slug": "cream-ottoman-lounge",
+    "product_id": 15676859285803,
+    "handle": "cream-ottoman-lounge-jalsa-qanab",
+    "admin_url": "https://admin.shopify.com/store/0uekra-zs/products/15676859285803",
+    "store_url": "https://majalisalfarah.shop/products/cream-ottoman-lounge-jalsa-qanab",
+    "status": "created"
   }
 ]

@@ -48,3 +48,5 @@ Each product must look like a **different sofa**, not a renamed twin.
 - Do NOT reuse the cream bouclé + sage pillows + fluted nesting tables + wavy mirror scene.
 - Match the assigned product's colour, fabric, and form exactly.
 - Change room setting, coffee table style, and accent palette so products are visually distinct at thumbnail size.
+- New products 16–22 must also differ from products 01–15 (no navy deep block twin, no cream bouclé U twin, no oatmeal chocolate L twin).
+- Crop Instagram UI / phone chrome out of moodboard refs; product photos must not include phone screenshots.

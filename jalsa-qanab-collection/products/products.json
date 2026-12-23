@@ -343,5 +343,166 @@
       "detail_en": "images/15-graphite-marble-shelf-detail-en.jpg",
       "detail_ar": "images/15-graphite-marble-shelf-detail-ar.jpg"
     }
+  },
+  {
+    "id": "16",
+    "slug": "pearl-rollarm-chaise-l",
+    "name": "Pearl Roll-Arm Chaise L",
+    "name_ar": "جلسة قناب L بذراعين أسطوانيين",
+    "tagline": "Pearl cream L-jalsa with thick cylindrical roll arms and chaise",
+    "color": "Pearl cream",
+    "fabric": "Smooth pearl cream performance weave",
+    "shape": "6-meter L-shaped jalsa with thick cylindrical rolled arms, slim dark metal legs, and a deep chaise return",
+    "accents": "Olive velvet, taupe geometric, and white square pillows plus a rust throw on the chaise",
+    "dims": "6 Meter (approx. W 420 × D 280 × H 74 cm)",
+    "seat_h": "40 cm",
+    "price": "SAR 5,600",
+    "compare_at": "SAR 6,700",
+    "source": "references/16-ref.jpg",
+    "images": {
+      "front": "images/16-pearl-rollarm-chaise-l-front.jpg",
+      "angle": "images/16-pearl-rollarm-chaise-l-angle.jpg",
+      "side": "images/16-pearl-rollarm-chaise-l-side.jpg",
+      "detail_en": "images/16-pearl-rollarm-chaise-l-detail-en.jpg",
+      "detail_ar": "images/16-pearl-rollarm-chaise-l-detail-ar.jpg"
+    }
+  },
+  {
+    "id": "17",
+    "slug": "pebble-cream-lounge",
+    "name": "Pebble Cream Lounge",
+    "name_ar": "جلسة حصى كريمية",
+    "tagline": "Cream pebble-end sofa lounge with rounded waterfall arms",
+    "color": "Warm cream",
+    "fabric": "Soft warm-cream linen-look upholstery",
+    "shape": "6-meter long lounge sofa with fully rounded pebble ends, low continuous back, and no square modular corners",
+    "accents": "Chocolate and sand square pillows; walnut rectangular coffee table and sculptural rust side stool",
+    "dims": "6 Meter (approx. W 380 × D 110 × H 76 cm)",
+    "seat_h": "42 cm",
+    "price": "SAR 5,300",
+    "compare_at": "SAR 6,300",
+    "source": "references/17-ref.jpg",
+    "images": {
+      "front": "images/17-pebble-cream-lounge-front.jpg",
+      "angle": "images/17-pebble-cream-lounge-angle.jpg",
+      "side": "images/17-pebble-cream-lounge-side.jpg",
+      "detail_en": "images/17-pebble-cream-lounge-detail-en.jpg",
+      "detail_ar": "images/17-pebble-cream-lounge-detail-ar.jpg"
+    }
+  },
+  {
+    "id": "18",
+    "slug": "ivory-chaise-block",
+    "name": "Ivory Chaise Block",
+    "name_ar": "جلسة شيز عاجي",
+    "tagline": "Ivory modular block sofa with oversized daybed chaise",
+    "color": "Ivory greige",
+    "fabric": "Ivory greige heathered performance weave",
+    "shape": "6-meter modular L with thick square seats and an oversized right-hand daybed chaise",
+    "accents": "Cream and cocoa pillows; cream rounded coffee table and travertine drum side table",
+    "dims": "6 Meter (approx. W 400 × D 310 × H 72 cm)",
+    "seat_h": "39 cm",
+    "price": "SAR 5,800",
+    "compare_at": "SAR 6,900",
+    "source": "references/18-ref.jpg",
+    "images": {
+      "front": "images/18-ivory-chaise-block-front.jpg",
+      "angle": "images/18-ivory-chaise-block-angle.jpg",
+      "side": "images/18-ivory-chaise-block-side.jpg",
+      "detail_en": "images/18-ivory-chaise-block-detail-en.jpg",
+      "detail_ar": "images/18-ivory-chaise-block-detail-ar.jpg"
+    }
+  },
+  {
+    "id": "19",
+    "slug": "sand-square-arm-l",
+    "name": "Sand Square-Arm L",
+    "name_ar": "جلسة رملية بأذرع مربعة",
+    "tagline": "Warm sand structured L with square track arms",
+    "color": "Warm sand",
+    "fabric": "Warm sand textured performance fabric",
+    "shape": "6-meter structured L-shaped jalsa with square track arms and long rectangular back cushions",
+    "accents": "Grey-brown square pillows; oval travertine coffee table on a fluted dark-wood pedestal",
+    "dims": "6 Meter (approx. W 430 × D 290 × H 73 cm)",
+    "seat_h": "41 cm",
+    "price": "SAR 5,700",
+    "compare_at": "SAR 6,800",
+    "source": "references/19-ref.jpg",
+    "images": {
+      "front": "images/19-sand-square-arm-l-front.jpg",
+      "angle": "images/19-sand-square-arm-l-angle.jpg",
+      "side": "images/19-sand-square-arm-l-side.jpg",
+      "detail_en": "images/19-sand-square-arm-l-detail-en.jpg",
+      "detail_ar": "images/19-sand-square-arm-l-detail-ar.jpg"
+    }
+  },
+  {
+    "id": "20",
+    "slug": "mocha-cylinder-l",
+    "name": "Mocha Cylinder L",
+    "name_ar": "جلسة موكا بأذرع أسطوانية",
+    "tagline": "Mocha taupe L-jalsa with rounded cylindrical arms",
+    "color": "Mocha taupe",
+    "fabric": "Mocha taupe bouclé-chenille blend",
+    "shape": "6-meter L-shaped jalsa with rounded cylindrical arms and deep floor-level seats",
+    "accents": "Charcoal and mocha square throw pillows",
+    "dims": "6 Meter (approx. W 410 × D 280 × H 70 cm)",
+    "seat_h": "38 cm",
+    "price": "SAR 5,900",
+    "compare_at": "SAR 7,000",
+    "source": "references/20-ref.jpg",
+    "images": {
+      "front": "images/20-mocha-cylinder-l-front.jpg",
+      "angle": "images/20-mocha-cylinder-l-angle.jpg",
+      "side": "images/20-mocha-cylinder-l-side.jpg",
+      "detail_en": "images/20-mocha-cylinder-l-detail-en.jpg",
+      "detail_ar": "images/20-mocha-cylinder-l-detail-ar.jpg"
+    }
+  },
+  {
+    "id": "21",
+    "slug": "speckle-tweed-chaise",
+    "name": "Speckle Tweed Chaise",
+    "name_ar": "جلسة شيز تويد مرقط",
+    "tagline": "Speckled tweed sectional with curved chaise end",
+    "color": "Speckled grey beige",
+    "fabric": "Speckled grey-beige tweed upholstery",
+    "shape": "6-meter modular sectional with curved chaise end and rounded corners against a dark slat wall",
+    "accents": "Matching speckled throw pillows",
+    "dims": "6 Meter (approx. W 400 × D 300 × H 72 cm)",
+    "seat_h": "40 cm",
+    "price": "SAR 6,000",
+    "compare_at": "SAR 7,100",
+    "source": "references/21-ref.jpg",
+    "images": {
+      "front": "images/21-speckle-tweed-chaise-front.jpg",
+      "angle": "images/21-speckle-tweed-chaise-angle.jpg",
+      "side": "images/21-speckle-tweed-chaise-side.jpg",
+      "detail_en": "images/21-speckle-tweed-chaise-detail-en.jpg",
+      "detail_ar": "images/21-speckle-tweed-chaise-detail-ar.jpg"
+    }
+  },
+  {
+    "id": "22",
+    "slug": "cream-ottoman-lounge",
+    "name": "Cream Ottoman Lounge",
+    "name_ar": "جلسة كريمية بمقعد عثماني",
+    "tagline": "Cream L-jalsa paired with a large square ottoman chaise",
+    "color": "Soft cream",
+    "fabric": "Soft cream woven upholstery",
+    "shape": "6-meter L-shaped jalsa with square arms, black tapered legs, and a large matching square ottoman used as a chaise extension",
+    "accents": "Olive, taupe, and cream pillows; mint-green clover coffee table",
+    "dims": "6 Meter (approx. W 400 × D 300 × H 73 cm)",
+    "seat_h": "40 cm",
+    "price": "SAR 5,500",
+    "compare_at": "SAR 6,500",
+    "source": "references/22-ref.jpg",
+    "images": {
+      "front": "images/22-cream-ottoman-lounge-front.jpg",
+      "angle": "images/22-cream-ottoman-lounge-angle.jpg",
+      "side": "images/22-cream-ottoman-lounge-side.jpg",
+      "detail_en": "images/22-cream-ottoman-lounge-detail-en.jpg",
+      "detail_ar": "images/22-cream-ottoman-lounge-detail-ar.jpg"
+    }
   }
 ]

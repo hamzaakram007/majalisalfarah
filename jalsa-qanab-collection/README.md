@@ -1,6 +1,6 @@
 # Jalsa Qanab — جلسة قناب
 
-Modern low-profile majlis / jalsa sofa collection for Majalis Alfarah: **15 products × 5 photos = 75 images**.
+Modern low-profile majlis / jalsa sofa collection for Majalis Alfarah: **22 products × 5 photos = 110 images**.
 
 Each product includes:
 
@@ -58,4 +58,11 @@ python3 upload_to_shopify.py
 12. Rose Quartz Cloud  
 13. Olive Wrap Banquette  
 14. Cognac Block Modular  
-15. Graphite Marble Shelf
+15. Graphite Marble Shelf  
+16. Pearl Roll-Arm Chaise L  
+17. Pebble Cream Lounge  
+18. Ivory Chaise Block  
+19. Sand Square-Arm L  
+20. Mocha Cylinder L  
+21. Speckle Tweed Chaise  
+22. Cream Ottoman Lounge

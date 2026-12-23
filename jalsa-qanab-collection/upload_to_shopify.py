@@ -265,6 +265,14 @@ def main():
 
     products = json.loads(PRODUCTS_JSON.read_text())
     only = set(sys.argv[1:]) if len(sys.argv) > 1 else None
+    results_path = ROOT / "shopify-upload-results.json"
+    existing_results = []
+    if results_path.exists():
+        try:
+            existing_results = json.loads(results_path.read_text())
+        except json.JSONDecodeError:
+            existing_results = []
+    results_by_id = {r.get("id"): r for r in existing_results if r.get("id")}
     results = []
 
     for p in products:
@@ -275,7 +283,8 @@ def main():
         existing = already_uploaded(handle)
         if existing:
             print(f"  skip existing id={existing}")
-            results.append({"id": p["id"], "product_id": existing, "status": "exists"})
+            prev = results_by_id.get(p["id"], {})
+            results.append({**prev, "id": p["id"], "product_id": existing, "slug": p["slug"], "handle": handle, "status": "exists"})
             continue
 
         for path, _, _ in image_rows(p):
@@ -306,9 +315,13 @@ def main():
         )
         time.sleep(0.5)
 
-    out = ROOT / "shopify-upload-results.json"
-    out.write_text(json.dumps(results, indent=2, ensure_ascii=False))
-    print(f"\nWrote {out} ({len(results)} products)")
+    # Merge with any untouched prior results so partial re-runs do not drop earlier products
+    merged = dict(results_by_id)
+    for r in results:
+        merged[r["id"]] = r
+    out_list = [merged[k] for k in sorted(merged)]
+    results_path.write_text(json.dumps(out_list, indent=2, ensure_ascii=False) + "\n")
+    print(f"\nWrote {results_path} ({len(out_list)} products)")
 
 
 if __name__ == "__main__":
